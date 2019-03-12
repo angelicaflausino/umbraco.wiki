@@ -7,7 +7,7 @@
 
 ## Etapa 1 - Criar solução
 * No visual studio clique em Arquivo > Novo Projeto > Web > ASP.NET Web application (.NET Framework). **Importante:** o target do framework deverá ser na versão **4.7.2**. Clique em OK
-* Na tela seguinte selecione o modelo **Vazio** e não ative nenhuma das caixas de seleção, deixas todas desmarcadas.
+* Na tela seguinte selecione o modelo **Vazio** e não ative nenhuma das caixas de seleção, deixe todas desmarcadas.
 
 ## Etapa 2 - Instalar o pacote UmbracoCMS
 * No gerenciador de pacotes Nuget pesquise por **UmbracoCMS** ou instale via console: `Install-Package UmbracoCms`
