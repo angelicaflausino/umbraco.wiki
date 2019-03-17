@@ -4,7 +4,7 @@
 
 # Termos e Conceitos
 ***
-## Seção
+## Section
 É onde você executas tarefas específicas de cada seção (ou seja os Menus da Dashboard).
 
 ## Tree / Nodes
